@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is DEB ID? Guide to Creating Your UGC-DEB Student ID (2027)</title>
+<meta name="description" content="Planning an online MBA, MCA, BBA, or distance degree in 2027? Learn what a DEB ID is, why UGC made it mandatory, and how to create your lifetime DEB ID in minutes.">
+<link rel="canonical" href="https://eduplier.com/what-is-deb-id-step-by-step-guide-ugc-online-admission">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #14306b;
+    --navy-deep: #0d2150;
+    --yellow: #ffd426;
+    --ink: #1f2937;
+    --muted: #5b6577;
+    --line: #dde3ef;
+    --tint: #f1f5fd;
+    --bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --navy: #9db8f5;
+      --navy-deep: #0d2150;
+      --ink: #e6eaf2;
+      --muted: #a4aec2;
+      --line: #2b3652;
+      --tint: #1a2340;
+      --bg: #0f1526;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1, h2, h3, th, .cta a, .toc-title {
+    font-family: Poppins, "Segoe UI", Arial, sans-serif;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 4.2vw, 2.7rem);
+    line-height: 1.2;
+    color: var(--navy);
+    margin: 0 0 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    color: var(--navy);
+    margin: 2.6rem 0 0.8rem;
+    padding-bottom: .4rem;
+    border-bottom: 3px solid var(--yellow);
+    clear: both;
+  }
+  h3 { font-size: 1.1rem; margin: 1.6rem 0 .3rem; color: var(--ink); }
+  p { margin: 0 0 1.1rem; }
+  a { color: var(--navy); text-underline-offset: 3px; }
+  a:focus-visible, .cta a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+  /* Image on the LEFT, text wraps on the right */
+  .hero-img {
+    float: left;
+    width: 48%;
+    margin: .35rem 1.6rem 1rem 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .hero-img img { display: block; width: 100%; height: auto; }
+  @media (max-width: 640px) {
+    .hero-img { float: none; width: 100%; margin: 0 0 1.4rem; }
+  }
+
+  ul, ol { padding-left: 1.3rem; margin: 0 0 1.2rem; }
+  li { margin-bottom: .55rem; }
+  li::marker { color: var(--navy); font-weight: 700; }
+
+  .table-scroll { overflow-x: auto; margin: 1rem 0 1.4rem; clear: both; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 1rem; }
+  th, td { text-align: left; padding: .75rem .9rem; border: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--navy-deep); color: #fff; font-size: .95rem; }
+  tr:nth-child(even) td { background: var(--tint); }
+
+  .steps { counter-reset: step; list-style: none; padding: 0; clear: both; }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding: .2rem 0 .2rem 3.2rem;
+    margin-bottom: 1.1rem;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute; left: 0; top: .1rem;
+    width: 2.2rem; height: 2.2rem; border-radius: 50%;
+    background: var(--yellow); color: #0d2150;
+    font: 700 1rem Poppins, sans-serif;
+    display: grid; place-items: center;
+  }
+
+  .note {
+    background: var(--tint);
+    border-left: 5px solid var(--yellow);
+    padding: 1rem 1.2rem;
+    border-radius: 0 8px 8px 0;
+    margin: 1.2rem 0;
+  }
+  .note p:last-child { margin-bottom: 0; }
+
+  .toc { background: var(--tint); border-radius: 10px; padding: 1rem 1.3rem; margin: 0 0 1.5rem; clear: both; }
+  .toc-title { font-weight: 600; margin: 0 0 .4rem; color: var(--navy); }
+  .toc ul { margin: 0; padding-left: 1.2rem; font-size: 1rem; }
+  .toc li { margin-bottom: .2rem; }
+
+  .cta {
+    margin-top: 3rem;
+    background: var(--navy-deep);
+    color: #fff;
+    border-radius: 14px;
+    padding: 2rem 1.6rem;
+    clear: both;
+  }
+  .cta h2 { color: #fff; border: 0; margin: 0 0 .6rem; padding: 0; }
+  .cta p { color: #dbe4fb; }
+  .cta a.btn {
+    display: inline-block;
+    background: var(--yellow); color: #0d2150;
+    font-weight: 600; text-decoration: none;
+    padding: .8rem 1.4rem; border-radius: 8px;
+  }
+  .cta a.btn:hover { filter: brightness(.95); }
+</style>
+</head>
+<body>
+<main class="wrap">
+<article>
+
+  <h1>What Is DEB ID? Step-by-Step Guide to Creating Your Mandatory UGC-DEB Student ID for Online Admission (2027)</h1>
+
+  <figure class="hero-img" style="margin-inline-start:0;margin-block-end:1rem;">
+    <img src="DEB ID_ Step-by-Step Guide for 2027.png" width="1672" height="941"
+         alt="Eduplier infographic: What is DEB ID? Step-by-step guide to creating your mandatory UGC-DEB student ID for online admission 2027 — visit the portal, register and create your DEB ID, then verify and use it for admission.">
+  </figure>
+
+  <p>If you are planning to enroll in an online MBA, MCA, BBA, BCA, B.Com, or Open and Distance Learning (ODL) degree in India for the 2027 academic session, there is one mandatory step you must complete before applying: creating your <strong>DEB ID</strong>.</p>
+
+  <p>Many students are already familiar with the ABC ID (Academic Bank of Credits) created via DigiLocker. Your DEB ID builds directly on it and serves as your official entry pass into UGC-approved online and distance education programs. Here is everything you need to know to generate yours quickly.</p>
+
+  <nav class="toc" aria-label="In this article">
+    <p class="toc-title">In this guide</p>
+    <ul>
+      <li><a href="#what">What is a DEB ID?</a></li>
+      <li><a href="#why">Why is it mandatory?</a></li>
+      <li><a href="#who">Who needs a DEB ID?</a></li>
+      <li><a href="#compare">DEB ID vs. ABC ID vs. APAAR ID</a></li>
+      <li><a href="#before">What you need before starting</a></li>
+      <li><a href="#steps">How to create your DEB ID</a></li>
+      <li><a href="#errors">How to fix errors</a></li>
+      <li><a href="#checklist">Checklist before paying fees</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="what">What Is a DEB ID?</h2>
+  <p>DEB ID stands for <strong>Distance Education Bureau Identification Number</strong>. It is a unique, lifelong student ID issued by the University Grants Commission – Distance Education Bureau (UGC-DEB) through <a href="https://deb.ugc.ac.in" rel="noopener">deb.ugc.ac.in</a>.</p>
+  <p>It is mandatory for learners enrolling in UGC-recognized ODL and online programs (beginning from the October 2024 academic cycle through 2026–27), and it links your verified digital identity directly to your university's enrollment records.</p>
+
+  <h2 id="why">Why Is It Mandatory?</h2>
+  <ul>
+    <li><strong>Prevents fake admissions:</strong> Ensures students only enroll in universities and programs that hold valid UGC-DEB recognition or entitlement.</li>
+    <li><strong>Verifies identity upfront:</strong> Syncs your DigiLocker-verified details with UGC's central database to prevent duplicate records.</li>
+    <li><strong>Lifetime validity:</strong> You generate it once, and it stays valid for future online or distance degrees.</li>
+  </ul>
+
+  <h2 id="who">Who Needs a DEB ID?</h2>
+  <p><strong>Required for:</strong></p>
+  <ul>
+    <li>Online PG degrees: MBA, MCA, M.Com, MA, M.Sc Data Science</li>
+    <li>Online UG degrees: BBA, BCA, B.Com, BA</li>
+    <li>Distance/ODL degrees, including IGNOU and state open universities</li>
+  </ul>
+  <p><strong>Not required for:</strong> regular on-campus degrees, short certificate courses/MOOCs, and foreign nationals.</p>
+
+  <h2 id="compare">DEB ID vs. ABC ID vs. APAAR ID</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>ID name</th><th>Created on</th><th>Main purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>APAAR ID</strong></td><td>DigiLocker</td><td>Permanent academic identity across India</td></tr>
+        <tr><td><strong>ABC ID</strong></td><td>DigiLocker</td><td>Digital bank account for storing and transferring credits</td></tr>
+        <tr><td><strong>DEB ID</strong></td><td>UGC-DEB Portal (deb.ugc.ac.in)</td><td>Mandatory prerequisite for online and distance admission</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="before">What You Need Before Starting</h2>
+  <ul>
+    <li>Your <strong>12-digit ABC ID / APAAR ID</strong> from DigiLocker (linked to your Aadhaar mobile number).</li>
+    <li><strong>Matching details:</strong> your name, date of birth, and gender on your APAAR/ABC card must match your Aadhaar and Class 10 certificate.</li>
+    <li>An active email address and mobile number for verification.</li>
+  </ul>
+
+  <h2 id="steps">Step-by-Step: How to Create Your DEB ID (2027)</h2>
+  <ol class="steps">
+    <li><strong>Generate your ABC ID.</strong> Sign in at <a href="https://digilocker.gov.in" rel="noopener">digilocker.gov.in</a> (or the DigiLocker app), search for Academic Bank of Credits / APAAR ID, and generate your 12-digit number if you haven't already.</li>
+    <li><strong>Open the UGC-DEB Student Portal.</strong> Visit <a href="https://deb.ugc.ac.in/studentdebid" rel="noopener">deb.ugc.ac.in/studentdebid</a>.</li>
+    <li><strong>Enter your details.</strong> Type in your 12-digit ABC ID along with your Aadhaar name, year of birth, gender, email, and mobile number, then complete verification.</li>
+    <li><strong>Accept the declaration.</strong> Confirm that you have checked your chosen university and program's recognition/entitlement status on the DEB website, tick <em>I Agree</em>, and submit.</li>
+    <li><strong>Save your DEB ID.</strong> Download or screenshot the confirmation page. You will enter this number on your university's online admission form.</li>
+  </ol>
+
+  <h2 id="errors">How to Fix Errors in Your DEB ID</h2>
+  <p>If you notice a mismatch in your name, date of birth, or gender after generating your ID:</p>
+  <ol>
+    <li>Check your APAAR/ABC card in DigiLocker and raise a correction ticket at <a href="https://support.abc.gov.in/" rel="noopener">support.abc.gov.in</a> (or call <strong>1800-889-3511</strong>).</li>
+    <li>Once updated on your APAAR card, sync the changes at <a href="https://deb.ugc.ac.in/StudentDEBId/UpdateDebDetails" rel="noopener">deb.ugc.ac.in/StudentDEBId/UpdateDebDetails</a>.</li>
+    <li>For DEB portal technical issues, contact UGC-DEB at <strong>011-23604645</strong>.</li>
+  </ol>
+
+  <h2 id="checklist">Quick Checklist Before Paying Fees</h2>
+  <div class="note">
+    <p>Generating a DEB ID does not make every advertised course valid. Always verify that your specific program (e.g., Online MBA or Online MCA) is listed as <strong>entitled for the current session</strong> on deb.ugc.ac.in.</p>
+    <p>Also remember that UGC prohibits practical-heavy courses like Engineering (B.Tech), Medical, Pharmacy, Nursing, and Ph.D. in online or distance mode.</p>
+  </div>
+
+  <h2 id="faq">Quick FAQ</h2>
+  <h3>Can I enroll in an Online MBA without a DEB ID?</h3>
+  <p>No. A valid DEB ID is mandatory for UGC-approved online and distance admissions in India (except for foreign nationals).</p>
+
+  <h3>Does a DEB ID expire?</h3>
+  <p>No. Once generated, it remains valid for life.</p>
+
+  <h3>Can I create a DEB ID without an ABC ID?</h3>
+  <p>No. An ABC ID created via DigiLocker is required to fetch your verified identity on the UGC-DEB portal.</p>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Need Help With Your 2027 Online Admission?</h2>
+    <p>Compare UGC-DEB entitled online MBA, MCA, BBA, and BCA universities on Eduplier, or connect with our academic counselors for free guidance on your DEB ID, documents, and university selection.</p>
+    <a class="btn" href="/">Talk to an Eduplier counselor</a>
+  </section>
+
+</article>
+</main>
+</body>
+</html>
