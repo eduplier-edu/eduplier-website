@@ -145,7 +145,7 @@
   <h1>What Is DEB ID? Step-by-Step Guide to Creating Your Mandatory UGC-DEB Student ID for Online Admission (2027)</h1>
 
   <figure class="hero-img" style="margin-inline-start:0;margin-block-end:1rem;">
-    <img src="DEB ID_ Step-by-Step Guide for 2027.png" width="1672" height="941"
+    <img src="deb-id-guide-2027.png" width="1672" height="941"
          alt="Eduplier infographic: What is DEB ID? Step-by-step guide to creating your mandatory UGC-DEB student ID for online admission 2027 — visit the portal, register and create your DEB ID, then verify and use it for admission.">
   </figure>
 
@@ -169,7 +169,7 @@
   </nav>
 
   <h2 id="what">What Is a DEB ID?</h2>
-  <p>DEB ID stands for <strong>Distance Education Bureau Identification Number</strong>. It is a unique, lifelong student ID issued by the University Grants Commission – Distance Education Bureau (UGC-DEB) through <a href="https://deb.ugc.ac.in" rel="noopener">deb.ugc.ac.in</a>.</p>
+  <p>DEB ID stands for <strong>Distance Education Bureau Identification Number</strong>. It is a unique, lifelong student ID issued by the University Grants Commission – Distance Education Bureau (UGC-DEB) through <a href="https://deb.ugc.ac.in" target="_blank" rel="noopener noreferrer">deb.ugc.ac.in</a>.</p>
   <p>It is mandatory for learners enrolling in UGC-recognized ODL and online programs (beginning from the October 2024 academic cycle through 2026–27), and it links your verified digital identity directly to your university's enrollment records.</p>
 
   <h2 id="why">Why Is It Mandatory?</h2>
@@ -211,8 +211,8 @@
 
   <h2 id="steps">Step-by-Step: How to Create Your DEB ID (2027)</h2>
   <ol class="steps">
-    <li><strong>Generate your ABC ID.</strong> Sign in at <a href="https://digilocker.gov.in" rel="noopener">digilocker.gov.in</a> (or the DigiLocker app), search for Academic Bank of Credits / APAAR ID, and generate your 12-digit number if you haven't already.</li>
-    <li><strong>Open the UGC-DEB Student Portal.</strong> Visit <a href="https://deb.ugc.ac.in/studentdebid" rel="noopener">deb.ugc.ac.in/studentdebid</a>.</li>
+    <li><strong>Generate your ABC ID.</strong> Sign in at <a href="https://digilocker.gov.in" target="_blank" rel="noopener noreferrer">digilocker.gov.in</a> (or the DigiLocker app), search for Academic Bank of Credits / APAAR ID, and generate your 12-digit number if you haven't already.</li>
+    <li><strong>Open the UGC-DEB Student Portal.</strong> Visit <a href="https://deb.ugc.ac.in/studentdebid" target="_blank" rel="noopener noreferrer">deb.ugc.ac.in/studentdebid</a>.</li>
     <li><strong>Enter your details.</strong> Type in your 12-digit ABC ID along with your Aadhaar name, year of birth, gender, email, and mobile number, then complete verification.</li>
     <li><strong>Accept the declaration.</strong> Confirm that you have checked your chosen university and program's recognition/entitlement status on the DEB website, tick <em>I Agree</em>, and submit.</li>
     <li><strong>Save your DEB ID.</strong> Download or screenshot the confirmation page. You will enter this number on your university's online admission form.</li>
@@ -221,8 +221,8 @@
   <h2 id="errors">How to Fix Errors in Your DEB ID</h2>
   <p>If you notice a mismatch in your name, date of birth, or gender after generating your ID:</p>
   <ol>
-    <li>Check your APAAR/ABC card in DigiLocker and raise a correction ticket at <a href="https://support.abc.gov.in/" rel="noopener">support.abc.gov.in</a> (or call <strong>1800-889-3511</strong>).</li>
-    <li>Once updated on your APAAR card, sync the changes at <a href="https://deb.ugc.ac.in/StudentDEBId/UpdateDebDetails" rel="noopener">deb.ugc.ac.in/StudentDEBId/UpdateDebDetails</a>.</li>
+    <li>Check your APAAR/ABC card in DigiLocker and raise a correction ticket at <a href="https://support.abc.gov.in/" target="_blank" rel="noopener noreferrer">support.abc.gov.in</a> (or call <strong>1800-889-3511</strong>).</li>
+    <li>Once updated on your APAAR card, sync the changes at <a href="https://deb.ugc.ac.in/StudentDEBId/UpdateDebDetails" target="_blank" rel="noopener noreferrer">deb.ugc.ac.in/StudentDEBId/UpdateDebDetails</a>.</li>
     <li>For DEB portal technical issues, contact UGC-DEB at <strong>011-23604645</strong>.</li>
   </ol>
 
@@ -245,7 +245,7 @@
   <section class="cta" aria-labelledby="cta-title">
     <h2 id="cta-title">Need Help With Your 2027 Online Admission?</h2>
     <p>Compare UGC-DEB entitled online MBA, MCA, BBA, and BCA universities on Eduplier, or connect with our academic counselors for free guidance on your DEB ID, documents, and university selection.</p>
-    <a class="btn" href="/">Talk to an Eduplier counselor</a>
+    <a class="btn" href="https://eduplier.com/" target="_blank" rel="noopener noreferrer">Talk to an Eduplier counselor</a>
   </section>
 
 </article>
