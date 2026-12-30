@@ -765,7 +765,56 @@ fbq('track', 'PageView');
     <p>Real 5.0-star feedback from students guided by Eduplier. New reviews appear here automatically.</p>
   </div>
 
-  <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+  <!-- 
+<!-- Lazy-loaded Google Reviews (Elfsight) -->
+<section class="c sec" id="reviews">
+  <div class="sh">
+    <span>What students say</span>
+    <h2>Reviews From Google</h2>
+    <p>Real 5.0-star feedback from students guided by Eduplier. New reviews appear here automatically.</p>
+  </div>
+
+  <div
+    id="eduplier-reviews-widget"
+    class="elfsight-app-61f0381a-c61a-4fcb-a504-cf162659df0a">
+  </div>
+</section>
+
+<script>
+(function () {
+  const section = document.getElementById("reviews");
+  if (!section) return;
+
+  let loaded = false;
+
+  function loadReviews() {
+    if (loaded) return;
+    loaded = true;
+
+    const script = document.createElement("script");
+    script.src = "https://elfsightcdn.com/platform.js";
+    script.async = true;
+
+    document.body.appendChild(script);
+  }
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        loadReviews();
+        observer.disconnect();
+      }
+    }, {
+      rootMargin: "300px 0px"
+    });
+
+    observer.observe(section);
+  } else {
+    loadReviews();
+  }
+})();
+</script>
+ Google Reviews | Untitled Google Reviews -->
   <script src="https://elfsightcdn.com/platform.js" async></script>
   <div class="elfsight-app-61f0381a-c61a-4fcb-a504-cf162659df0a"></div>
 </section>
