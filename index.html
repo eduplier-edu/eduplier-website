@@ -1201,5 +1201,41 @@ document.getElementById("leadForm").addEventListener("submit",async function(e){
 </script>
 
 <script src="/form-to-sheet.js"></script>
+  <!-- Extra PG courses -->
+<style>.cat{grid-column:1/-1;margin:14px 0 0;font-size:1.15rem;color:var(--navy)}</style>
+<script>
+PG = [
+  ["Management & Commerce", "Online MBA", "🎓", "/online-mba.html"],
+  ["Management & Commerce", "Online M.Com", "📈", "/online-mcom.html"],
+  ["Computer Applications & IT", "Online MCA", "💻", "/online-mca.html"],
+  ["Science", "Online M.Sc. Mathematics", "📐", "/lpu-online.html"],
+  ["Science", "Online M.Sc. Economics", "📊", "/lpu-online.html"],
+  ["Science", "Online M.Sc. Data Science", "🧠", "/lpu-online.html"],
+  ["Arts", "Online M.A. English", "📖", "/online-ma.html"],
+  ["Arts", "Online M.A. History", "🏛️", "/online-ma.html"],
+  ["Arts", "Online M.A. Sociology", "👥", "/online-ma.html"],
+  ["Arts", "Online M.A. Political Science", "⚖️", "/online-ma.html"]
+];
+
+show = function (k) {
+  document.querySelectorAll("#tabs button").forEach(function (b) {
+    b.classList.toggle("on", b.dataset.t === k);
+  });
+  var last = "";
+  cg.innerHTML = (k === "pg" ? PG : UG).map(function (c) {
+    var pg = k === "pg", head = "";
+    if (pg && c[0] !== last) { last = c[0]; head = '<h3 class="cat">' + last + '</h3>'; }
+    return head + '<div class="cc"><div class="ic">' + c[2] + '</div><h3>' + c[1] +
+      '</h3><div class="du">Duration: ' + (pg ? "2 Years" : c[4]) +
+      '</div><a class="rm" href="' + (pg ? c[3] : c[5]) + '">Read More →</a></div>';
+  }).join("");
+};
+show("pg");
+
+["Online M.Sc"].forEach(function (name) {
+  var list = document.getElementById("program");
+  list.add(new Option(name), list.options[list.options.length - 1]);
+});
+</script>
 </body>
 </html>
